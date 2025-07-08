@@ -1,0 +1,84 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Ana López",
+      "correo": "ana.lopez@gmail.com",
+      "rol": "user",
+      "edad": 28,
+      "activo": true,
+      "telefono": "3001234567"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Ruiz",
+      "correo": "carlos.ruiz@gmail.com",
+      "rol": "admin",
+      "edad": 35,
+      "activo": true,
+      "telefono": "3114567890"
+    },
+    {
+      "id": 3,
+      "nombre": "Laura Pérez",
+      "correo": "laura@gmail.com",
+      "rol": "user",
+      "edad": 24,
+      "activo": true,
+      "telefono": "3120000000"
+    },
+    {
+      "id": 4,
+      "nombre": "David Gómez",
+      "correo": "david@correo.com",
+      "rol": "moderador",
+      "edad": 30,
+      "activo": true,
+      "telefono": "3101111111"
+    },
+    {
+      "id": 5,
+      "nombre": "Julián Restrepo",
+      "correo": "julian@ejemplo.com",
+      "rol": "editor",
+      "edad": 22,
+      "activo": true,
+      "telefono": "3112223344"
+    },
+    {
+      "id": 6,
+      "nombre": "Usuario a eliminar",
+      "correo": "eliminar@correo.com",
+      "rol": "user",
+      "edad": 29,
+      "activo": false,
+      "telefono": "3100000000"
+    }
+  ],
+  "tareas": [
+    {
+      "id": 1,
+      "titulo": "Tarea inicial",
+      "estado": "pendiente",
+      "prioridad": "alta",
+      "fechaEntrega": "2024-06-20",
+      "usuarioId": 1
+    },
+    {
+      "id": 2,
+      "titulo": "Revisar diseño",
+      "estado": "incompleto",
+      "prioridad": "baja",
+      "fechaEntrega": "2024-06-15",
+      "usuarioId": 2
+    },
+    {
+      "id": 3,
+      "titulo": "Diseñar interfaz",
+      "estado": "pendiente",
+      "prioridad": "alta",
+      "fechaEntrega": "2024-07-10",
+      "usuarioId": 3
+    }
+  ]
+}
